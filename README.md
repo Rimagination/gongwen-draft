@@ -2,9 +2,9 @@
 
 # gongwen-draft
 
-**中文公文写作与审核 Skill。** 可以起草通知、请示、报告和会议纪要，核对政策出处，导出 Word 草稿。缺少发文单位、日期或正式依据时，先列出待补信息。
+**中文公文写作与审核 Skill。** 遵循“先查、先核、再写”的流程，先查政策原文、核对适用范围，再动笔。 可以起草通知、请示、报告和会议纪要，核对政策出处，导出 Word 草稿。缺少发文单位、日期或正式依据时，先列出待补信息。
 
-**Draft and review Chinese official documents.** This agent skill helps prepare notices, requests for approval, reports and meeting minutes in Chinese. Provide the source material and intended audience. Check policy citations and issuing authority before circulating a Word draft.
+**Draft and review Chinese official documents.** Check policy sources and verify their scope before drafting. This agent skill helps prepare notices, requests for approval, reports and meeting minutes in Chinese. Provide the source material and intended audience. Check policy citations and issuing authority before circulating a Word draft.
 
 > 根据这份会议记录起草一份通知。把讨论中的建议和已通过的决定分开，时间、地点未定的内容先留空。
 
