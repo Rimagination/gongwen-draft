@@ -2,9 +2,15 @@
 
 # gongwen-draft
 
-gongwen-draft 是一个中文公文与政务材料写作 Agent skill，用于起草、改写、审核、政策核验和 Word 草稿导出。
+**中文公文写作与审核 Skill。** 可以起草通知、请示、报告和会议纪要，核对政策出处，导出 Word 草稿。缺少发文单位、日期或正式依据时，先列出待补信息。
 
-本项目的目标是在事实、文种、权限、格式、字体、标点、政策引用和输出流程上尽量减少常见风险。核心工作方式是：**先查、先核、再写**。
+**Draft and review Chinese official documents.** This agent skill helps prepare notices, requests for approval, reports and meeting minutes in Chinese. Provide the source material and intended audience. Check policy citations and issuing authority before circulating a Word draft.
+
+> 根据这份会议记录起草一份通知。把讨论中的建议和已通过的决定分开，时间、地点未定的内容先留空。
+
+> Draft a notice in Chinese from these minutes. Separate approved decisions from proposals. Leave unconfirmed dates and locations blank.
+
+[使用说明 / Skill instructions](SKILL.md)
 
 ## 支持范围
 
