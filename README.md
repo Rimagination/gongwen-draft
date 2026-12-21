@@ -2,41 +2,21 @@
 
 # gongwen-draft
 
-**中文公文写作与审核 Skill。** 遵循“先查、先核、再写”的流程，先查政策原文、核对适用范围，再动笔。 可以起草通知、请示、报告和会议纪要，核对政策出处，导出 Word 草稿。缺少发文单位、日期或正式依据时，先列出待补信息。
+**简体中文** · [English](./README.en.md)
 
-**Draft and review Chinese official documents.** Check policy sources and verify their scope before drafting. This agent skill helps prepare notices, requests for approval, reports and meeting minutes in Chinese. Provide the source material and intended audience. Check policy citations and issuing authority before circulating a Word draft.
+**中文公文写作与审核 Skill。** 遵循“先查、先核、再写”的流程，先查政策原文、核对适用范围，再动笔。可以起草通知、请示、报告和会议纪要，核对政策出处，导出 Word 草稿。缺少发文单位、日期或正式依据时，先列出待补信息。
 
-> 根据这份会议记录起草一份通知。把讨论中的建议和已通过的决定分开，时间、地点未定的内容先留空。
-
-> Draft a notice in Chinese from these minutes. Separate approved decisions from proposals. Leave unconfirmed dates and locations blank.
-
-[使用说明 / Skill instructions](SKILL.md)
-
-## 支持范围
-
-gongwen-draft 支持 23 种公文与政务材料写作样式：15 种法定公文文种，另含调研报告等 8 类常见机关材料。
-
-**法定公文（15 种，完整支持）**
-
-覆盖《党政机关公文处理工作条例》规定的全部法定文种：决议、决定、命令（令）、公报、公告、通告、意见、通知、通报、报告、请示、批复、议案、函、纪要。
-
-**扩展政务材料（8 类常见机关材料）**
-
-支持工作总结、工作方案、调研报告、讲话稿、汇报材料、简报、情况专报、回复函。
-
-## 推荐搭配的 Agent 工具
-
-<img src="assets/agent-logos/qoder.png" alt="Qoder" width="20" height="20" align="absmiddle"> [QoderWork CN / Qoder CN](https://www.aliyun.com/product/lingma)：适合中文办公、材料整理和写作工作流。
-
-<img src="assets/agent-logos/zcode-official.png" alt="ZCode" width="20" height="20" align="absmiddle"> [ZCode](https://zcode.z.ai/)：适合技能维护、长任务和深度调整。
-
-<img src="assets/agent-logos/workbuddy.svg" alt="WorkBuddy" width="20" height="20" align="absmiddle"> [WorkBuddy](https://www.codebuddy.cn/work/)：适合办公场景、多任务执行和交付型工作。
+[快速使用](#快速使用) · [支持范围](#支持范围) · [Word 与字体配置](#word-与字体配置) · [技能说明](SKILL.md)
 
 ## 快速使用
 
-请帮我安装这个 skill：https://github.com/Rimagination/gongwen-draft
+请先对材料脱敏。让你的 Agent 安装这个技能，已安装时可以直接试用下方的会议示例。
 
-安装后在对话中说”使用 gongwen-draft”即可。以下是四种典型用法：
+```text
+请帮我安装这个 skill：https://github.com/Rimagination/gongwen-draft
+```
+
+安装后说“使用 gongwen-draft”，再给出拟制文种和材料。
 
 **示例 1：起草通知**
 
@@ -48,6 +28,10 @@ gongwen-draft 支持 23 种公文与政务材料写作样式：15 种法定公�
 发文机关：XX区人民政府办公室
 主送机关：各街道办事处、区直有关部门
 ```
+
+**核对草稿**时，确认每项任务对应的单位和时限与记录一致。发文字号、成文日期和未经确认的事项应留空或标为待补，草稿须按单位流程复核。
+
+## 常用案例
 
 **示例 2：审核请示**
 
@@ -77,7 +61,19 @@ gongwen-draft 支持 23 种公文与政务材料写作样式：15 种法定公�
 请使用 gongwen-draft，起草《关于做好夏季防汛准备工作的通知》，并导出带红头样式的 Word 草稿。发文机关标志用“XX区人民政府办公室文件”，发文字号先写“〔由用户单位填写〕”，本通知不填写签发人。主送机关为各街道办事处、区直有关部门；主要事项包括排查排水管网、修订防汛预案、落实24小时值班。请不要生成印章，不要编造真实发文字号、签发人或审批状态。
 ```
 
-## 能做什么
+## 支持范围
+
+gongwen-draft 支持 23 种公文与政务材料写作样式：15 种法定公文文种，另含调研报告等 8 类常见机关材料。
+
+**法定公文（15 种，完整支持）**
+
+覆盖《党政机关公文处理工作条例》规定的全部法定文种：决议、决定、命令（令）、公报、公告、通告、意见、通知、通报、报告、请示、批复、议案、函、纪要。
+
+**扩展政务材料（8 类常见机关材料）**
+
+支持工作总结、工作方案、调研报告、讲话稿、汇报材料、简报、情况专报、回复函。
+
+### 能做什么
 
 - 起草和改写：把会议记录、工作要点、调研材料整理成规范初稿。
 - 政策研究：优先检索中国政府网、国务院部门官网、国家法律法规数据库、地方政府官网等权威来源。
@@ -86,7 +82,7 @@ gongwen-draft 支持 23 种公文与政务材料写作样式：15 种法定公�
 - 语言润色：压缩空泛表达，降低夸大口吻，保留原有事实和单位口径。
 - Word 导出：默认按普通公文草稿排版；仅在明确指定红头版头并提供授权字段或占位符时生成红头样式，导出前检查字体，不静默替换。
 
-## 相比同类项目的优势
+### 相比同类项目的优势
 
 很多同类项目已经覆盖文种、模板、格式规范或 Word 导出。gongwen-draft 的重点是把这些能力连成一条完整工作流，让用户从素材进入到草稿交付都有明确步骤和校验点。
 
@@ -99,7 +95,15 @@ gongwen-draft 支持 23 种公文与政务材料写作样式：15 种法定公�
 | 交付可落地 | 支持按公文习惯导出 Word 草稿，并在导出前检查字体；缺少关键字体时停止导出。 |
 | 发布可验证 | 内置脚本和 CI 检查文种覆盖、语言风险、政策引用、字体资产和导出流程，方便持续维护。 |
 
-## 政策引用规则
+## 使用红线
+
+- 不伪造、冒用或模拟真实机关的正式发文，包括机关名称、发文字号、签发人、印章和审批意见。
+- 不编造政策依据、统计数据、会议结论、领导讲话或审批状态。
+- 不把转载文章、培训材料、社区项目或搜索摘要当作制度依据。
+- 涉密、个人敏感、处分、人事、财政资金、行政处罚等材料应先脱敏，并按单位流程审核。
+- 生成内容只是草稿，正式发文前仍需完成审核、会签、签发和保密审查。
+
+### 政策引用规则
 
 正文政策依据优先来自 [中国政府网](https://www.gov.cn/)、[国家法律法规数据库](https://flk.npc.gov.cn/)、国务院部门官网、地方政府官网和其他官方公开发布平台。
 
@@ -123,13 +127,13 @@ gongwen-draft 支持 23 种公文与政务材料写作样式：15 种法定公�
 
 Word 文件通常只记录字体名称，不一定嵌入字体文件。跨设备使用时，对方电脑也需要安装相同字体。
 
-## 使用红线
+### 推荐搭配的 Agent 工具
 
-- 不伪造、冒用或模拟真实机关的正式发文，包括机关名称、发文字号、签发人、印章和审批意见。
-- 不编造政策依据、统计数据、会议结论、领导讲话或审批状态。
-- 不把转载文章、培训材料、社区项目或搜索摘要当作制度依据。
-- 涉密、个人敏感、处分、人事、财政资金、行政处罚等材料应先脱敏，并按单位流程审核。
-- 生成内容只是草稿，正式发文前仍需完成审核、会签、签发和保密审查。
+<img src="assets/agent-logos/qoder.png" alt="Qoder" width="20" height="20" align="absmiddle"> [QoderWork CN / Qoder CN](https://www.aliyun.com/product/lingma)：适合中文办公、材料整理和写作工作流。
+
+<img src="assets/agent-logos/zcode-official.png" alt="ZCode" width="20" height="20" align="absmiddle"> [ZCode](https://zcode.z.ai/)：适合技能维护、长任务和深度调整。
+
+<img src="assets/agent-logos/workbuddy.svg" alt="WorkBuddy" width="20" height="20" align="absmiddle"> [WorkBuddy](https://www.codebuddy.cn/work/)：适合办公场景、多任务执行和交付型工作。
 
 ## 参考来源
 
