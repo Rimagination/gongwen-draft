@@ -1,3 +1,5 @@
+<div align="center">
+
 ![Preview of a draft Chinese official document in Word](assets/readme-banner.png)
 
 # gongwen-draft
@@ -7,6 +9,8 @@
 **Draft and review Chinese official documents.** Check policy sources and verify their scope before drafting. This agent skill helps prepare notices, requests for approval, reports and meeting minutes in Chinese. Provide the source material and intended audience. Check policy citations and issuing authority before circulating a Word draft.
 
 [Quick start](#quick-start) · [Supported documents](#supported-documents) · [Word and fonts](#word-and-fonts) · [Skill instructions](SKILL.md)
+
+</div>
 
 ## Quick Start
 
