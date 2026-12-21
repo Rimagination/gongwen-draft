@@ -162,3 +162,22 @@ Word 文件通常只记录字体名称，不一定嵌入字体文件。跨设备
 | [linhut/document-ai-assistant](https://github.com/linhut/document-ai-assistant) | 模板管理、格式检测、字体校验、预览下载和本地优先处理。 |
 | [kairiclabs/gejian](https://github.com/kairiclabs/gejian) | 将格式检查作为独立产品能力，先做高信号规则再逐步扩展。 |
 | [cycleuser/Skills official-document-writer](https://github.com/cycleuser/Skills/tree/main/skills/official-document-writer) | 轻量注册表 skill 的包装方式、快速命令和低门槛触发体验。 |
+
+## 作者名片
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/Rimagination/easygee/main/assets/readme/author-card.webp"><img src="https://raw.githubusercontent.com/Rimagination/easygee/main/assets/readme/author-card.webp" width="800" alt="川柏同学的名片，含 GitHub 账号 Rimagination 和微信二维码。点击查看原图。"></a>
+</p>
+
+## Star History
+
+<p align="center">
+  <a href="https://www.star-history.com/?repos=Rimagination%2Fgongwen-draft&amp;type=date&amp;legend=top-left">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=Rimagination%2Fgongwen-draft&amp;type=date&amp;legend=top-left&amp;theme=dark">
+      <img src="https://api.star-history.com/svg?repos=Rimagination%2Fgongwen-draft&amp;type=date&amp;legend=top-left&amp;theme=light" width="720" alt="GitHub Star 变化曲线 · Rimagination/gongwen-draft">
+    </picture>
+  </a>
+</p>
+
+[查看交互版 Star History](https://www.star-history.com/?repos=Rimagination%2Fgongwen-draft&type=date&legend=top-left)
